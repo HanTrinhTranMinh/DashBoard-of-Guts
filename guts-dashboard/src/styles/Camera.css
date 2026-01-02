@@ -12,26 +12,31 @@
 }
 
 .camera-image-block img {
-  width: 100%;
-  height: auto;
+  width: 75%;
+  height: 100%;
+  padding: auto;
   border-radius: 12px;
-  border: 2px solid rgba(255, 255, 255, 0.2);
+  border: 2px solid #a5d6a7;
   object-fit: cover;
+  background: #f1f8e9;
 }
 
 .image-label {
   margin-top: 10px;
   font-size: 16px;
-  color: #fff;
+  color: #388e3c;
   opacity: 0.85;
 }
+
 .camera-feed {
   width: 100%;
-  background: rgba(255, 255, 255, 0.05);
+  background: #e8f5e9;
   margin-bottom: 20px;
   backdrop-filter: blur(10px);
   border-radius: 15px;
   padding: 20px;
-  border: 2px solid #4fc3f7; /* Viền xanh dương rõ nét */
-  box-shadow: 0 0 10px rgba(79, 195, 247, 0.3); /* Bóng nhẹ */
+  border: 2px solid #43a047; /* Viền xanh lá rõ nét */
+  box-shadow: 0 0 10px #a5d6a7; /* Bóng nhẹ xanh lá */
+  height: auto;
+  padding-bottom: 50px;
 }

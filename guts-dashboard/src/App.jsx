@@ -13,7 +13,7 @@ function App() {
   useEffect(() => {
     const updateTime = () => {
       const now = new Date();
-      const time = now.toLocaleString('vi-VN', {
+      const time = now.toLocaleString('en-US', {
         weekday: 'short',
         year: 'numeric',
         month: 'numeric',
@@ -42,14 +42,14 @@ function App() {
         <div className="sidebar">
           <div className="logo">
             <h1>Detect H2</h1>
-            <p>Hệ thống giám sát công nghiệp</p>
+            <p>Industrial Monitoring System</p>
           </div>
 
           <ul className="nav-menu">
             <li className="nav-item">
               <a className="nav-link" href="/home">
                 <span className="nav-icon">🏠</span>
-                <span>Trang chủ</span>
+                <span>Home</span>
               </a>
             </li>
             <li className="nav-item">
@@ -67,7 +67,7 @@ function App() {
           </ul>
           <div className="logout-container">
             <button onClick={handleLogout} className="logout-link">
-              🔓 Đăng xuất
+              🔓 Logout
             </button>
           </div>
         </div>
